@@ -1,9 +1,12 @@
-# Microsoft Agent Framework (required --pre flag for preview)
-agent-framework-azure-ai
+# Microsoft Agent Framework (required --pre flag for preview)  
+agent-framework-azure-ai --pre
 
 # Core dependencies
 openai>=1.0.0
 python-dotenv>=1.0.0
+
+# Web framework for deployment
+streamlit>=1.28.0
 
 # Additional utilities
 requests>=2.31.0

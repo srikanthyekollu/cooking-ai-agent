@@ -1,6 +1,10 @@
 # Cooking AI Agent
 
-A powerful interactive console application that leverages GitHub Models and Microsoft Agent Framework to provide intelligent cooking assistance.
+A powerful interactive cooking assistant that leverages GitHub Models and Microsoft Agent Framework to provide intelligent cooking assistance. Available as both a console application and a web interface.
+
+## 🌐 Live Demo
+
+**Web Version**: [Deploy on Render](https://render.com) - See deployment instructions below
 
 ## Features
 
@@ -185,6 +189,43 @@ python setup.py
 # Or install manually
 pip install -r requirements.txt
 ```
+
+## 🚀 Deployment on Render
+
+### Quick Deploy (One-Click)
+1. Fork this repository to your GitHub account
+2. Go to [Render.com](https://render.com) and sign up/login
+3. Click "New" → "Web Service"
+4. Connect your GitHub repo: `your-username/cooking-ai-agent`
+5. Configure:
+   - **Build Command**: `pip install -r requirements.txt && pip install agent-framework-azure-ai --pre`
+   - **Start Command**: `streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true`
+   - **Environment Variables**:
+     - `GITHUB_TOKEN` = your GitHub Personal Access Token
+     - `MODEL_ID` = `openai/gpt-4.1-mini`
+6. Click "Create Web Service"
+
+### Manual Deploy Steps
+```bash
+# 1. Push to GitHub (if not done)
+git add .
+git commit -m "Add web deployment files"
+git push origin main
+
+# 2. Deploy to Render
+# Use the render.yaml file for automatic configuration
+```
+
+### Environment Variables for Render
+```
+GITHUB_TOKEN=your_github_personal_access_token_here
+MODEL_ID=openai/gpt-4.1-mini
+PYTHON_VERSION=3.11.0
+```
+
+### 🌐 Access Your Deployed App
+After deployment, your cooking agent will be available at:
+`https://your-app-name.onrender.com`
 
 ## Development
 
