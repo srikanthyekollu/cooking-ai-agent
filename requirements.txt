@@ -1,0 +1,15 @@
+# Microsoft Agent Framework (required --pre flag for preview)
+agent-framework-azure-ai
+
+# Core dependencies
+openai>=1.0.0
+python-dotenv>=1.0.0
+
+# Additional utilities
+requests>=2.31.0
+rich>=13.0.0
+asyncio
+
+# Optional: For recipe data and nutrition info
+beautifulsoup4>=4.12.0
+lxml>=4.9.0
